@@ -9,17 +9,17 @@
 <table>
   <tr>
     <td width="220" align="center" valign="top">
-      <img src="https://avatars.githubusercontent.com/huydepayqiu119-cpu?v=4" width="160" style="border-radius:12px;" alt="avatar" />
+      <img src="https://avatars.githubusercontent.com/acc21002828-spec?v=4" width="160" style="border-radius:12px;" alt="avatar" />
       <br/><br/>
-      <a href="https://github.com/huydepayqiu119-cpu">
+      <a href="https://github.com/acc21002828-spec">
         <img src="https://img.shields.io/badge/-GitHub%20PRO-181717?style=flat-square&logo=github&logoColor=white" />
       </a>
       <br/><br/>
-      <a href="https://github.com/huydepayqiu119-cpu?tab=followers">
-        <img src="https://img.shields.io/github/followers/huydepayqiu119-cpu?style=flat-square&logo=github&logoColor=white&labelColor=181717" />
+      <a href="https://github.com/acc21002828-spec?tab=followers">
+        <img src="https://img.shields.io/github/followers/acc21002828-spec?style=flat-square&logo=github&logoColor=white&labelColor=181717" />
       </a>
       <br/><br/>
-      <img src="https://komarev.com/ghpvc/?username=huydepayqiu119-cpu&style=flat-square&color=58a6ff" alt="profile views" />
+      <img src="https://komarev.com/ghpvc/?username=acc21002828-spec&style=flat-square&color=58a6ff" alt="profile views" />
     </td>
     <td valign="top">
       <h2>👤 Huy Nguyễn</h2>
